@@ -1,0 +1,22 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background of the progress bar -->
+    <item android:id="@android:id/background">
+        <shape>
+            <corners android:radius="10dp" />
+            <solid android:color="@color/exp_bar_bg" />
+        </shape>
+    </item>
+
+    <!-- Progress part of the bar -->
+    <item android:id="@android:id/progress">
+        <scale android:scaleWidth="100%">
+            <shape>
+                <corners android:radius="10dp" />
+                <gradient
+                    android:startColor="@color/system_blue"
+                    android:endColor="@color/system_purple"
+                    android:angle="0" />
+            </shape>
+        </scale>
+    </item>
+</layer-list>

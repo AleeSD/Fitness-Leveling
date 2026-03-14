@@ -1,0 +1,17 @@
+<resources>
+    <!-- Paleta Dark/Neon "System" -->
+    <color name="dark_background">#050505</color>
+    <color name="surface_card">#121214</color>
+    <color name="text_primary">#F0F0F0</color>
+    <color name="text_secondary">#8E8E93</color>
+
+    <!-- Colores de Acento (Neon) -->
+    <color name="system_blue">#00D1FF</color>
+    <color name="system_purple">#9D50BB</color>
+    <color name="system_cyan">#6EFFF0</color>
+    <color name="system_gold">#FFD700</color>
+
+    <!-- Barra de progreso -->
+    <color name="exp_bar_bg">#1C1C1E</color>
+    <color name="exp_bar_glow">#4000D1FF</color>
+</resources>

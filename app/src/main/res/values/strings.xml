@@ -1,0 +1,108 @@
+<resources>
+    <string name="app_name">System Leveling</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">INICIO DE SESIÓN</string>
+    <string name="login_subtitle">INGRESA AL SISTEMA</string>
+    <string name="username_label">USUARIO O EMAIL</string>
+    <string name="username_hint">hunter@system.io</string>
+    <string name="password_label">CONTRASEÑA</string>
+    <string name="password_hint">••••••••</string>
+    <string name="login_button">ENTRAR AL SISTEMA</string>
+    <string name="no_account_text">¿No tienes una cuenta?</string>
+    <string name="register_link">Regístrate</string>
+    <string name="terms_text">Al continuar, aceptas los</string>
+    <string name="terms_link">Términos y Condiciones</string>
+    <string name="logo_desc">Logo del Sistema</string>
+    <string name="lang_es">ES</string>
+    <string name="lang_en">EN</string>
+
+    <!-- Register Screen -->
+    <string name="register_title">NUEVO REGISTRO</string>
+    <string name="register_subtitle">VINCÚLATE AL SISTEMA</string>
+    <string name="full_name_label">NOMBRE COMPLETO</string>
+    <string name="full_name_hint">Sung Jin-Woo</string>
+    <string name="confirm_password_label">CONFIRMAR CONTRASEÑA</string>
+    <string name="register_button">CREAR CUENTA</string>
+    <string name="already_have_account">¿Ya tienes una cuenta?</string>
+    <string name="login_link">Inicia Sesión</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_lessons">Lessons</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Terms Modal -->
+    <string name="terms_title">TÉRMINOS Y CONDICIONES</string>
+    <string name="terms_subtitle">Quest de Aceptación del Sistema</string>
+    <string name="terms_intro">Bienvenido al Sistema de Leveling. Antes de comenzar tu viaje, debes aceptar las siguientes condiciones:</string>
+    <string name="terms_item_1">Acepto entrenar diariamente y completar todas las misiones asignadas por el Sistema.</string>
+    <string name="terms_item_2">Comprendo que fallar en completar las misiones diarias resultará en la activación de la Penalty Zone.</string>
+    <string name="terms_item_3">Acepto que mis estadísticas y progreso serán monitoreados en tiempo real por el Sistema.</string>
+    <string name="terms_item_4">Me comprometo a no abandonar mi entrenamiento sin importar la dificultad.</string>
+    <string name="terms_warning">Una vez que aceptes, serás vinculado al Sistema permanentemente. ¿Estás preparado para convertirte en un verdadero Hunter?</string>
+    <string name="accept_button">ACEPTAR QUEST</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_title">BIENVENIDO</string>
+    <string name="welcome_subtitle">HUNTER</string>
+    <string name="system_title">System Leveling</string>
+    <string name="system_subtitle">The Fitness Awakening</string>
+    <string name="welcome_quote">\"Conviértete en el protagonista de tu propia evolución.\"</string>
+    <string name="welcome_desc_1">System Leveling es una aplicación de fitness gamificada inspirada en la estética y narrativa de los sistemas de RPG coreanos (Manhwa).</string>
+    <string name="welcome_desc_2">El objetivo es transformar el ejercicio físico tradicional en una experiencia de \"Subida de Nivel\", donde cada flexión cuenta para mejorar tus estadísticas reales y virtuales.</string>
+    <string name="menu_misiones">MISIONES</string>
+    <string name="menu_misiones_desc">Completa desafíos diarios y gana recompensas</string>
+    <string name="menu_rankings">RANKINGS</string>
+    <string name="menu_rankings_desc">Sube de Rango E a Rango S</string>
+    <string name="menu_stats">STATS</string>
+    <string name="menu_stats_desc">Mejora STR, AGI, VIT e INT</string>
+    <string name="menu_castigos">CASTIGOS</string>
+    <string name="menu_castigos_desc">No falles o enfrenta la Penalty Zone</string>
+    <string name="warning_title">ADVERTENCIA DEL SISTEMA</string>
+    <string name="warning_desc">Las misiones diarias no son opcionales. Si no completas tus objetivos antes de la medianoche, se activará el modo de Penalty Zone.</string>
+    <string name="continue_adventure">COMENZAR AVENTURA</string>
+
+    <!-- Level Selection Screen -->
+    <string name="level_selection_title">SELECCIÓN DE NIVEL</string>
+    <string name="level_selection_subtitle">Elige tu punto de partida</string>
+    <string name="level_selection_description">El Sistema evaluará tus capacidades actuales. Selecciona tu nivel de experiencia con ejercicios calisténicos:</string>
+    <string name="beginner_title">PRINCIPIANTE</string>
+    <string name="beginner_rank">Rango E</string>
+    <string name="beginner_description">Nuevo en el entrenamiento. Ejercicios básicos y fundamentos.</string>
+    <string name="beginner_details">• 20-25 ejercicios básicos\n• Tiempo: 20 minutos\n• Enfoque en forma correcta</string>
+    <string name="intermediate_title">INTERMEDIO</string>
+    <string name="intermediate_rank">Rango C</string>
+    <string name="intermediate_description">Experiencia moderada. Listo para desafíos mayores.</string>
+    <string name="intermediate_details">• 30-35 ejercicios variados\n• Tiempo: 25 minutos\n• Combinación de intensidad</string>
+    <string name="advanced_title">AVANZADO</string>
+    <string name="advanced_rank">Rango A</string>
+    <string name="advanced_description">Atleta experimentado. Dominación absoluta del cuerpo.</string>
+    <string name="advanced_details">• 35-40 ejercicios intensos\n• Tiempo: 30 minutos\n• Máximo rendimiento</string>
+    <string name="select_button">SELECCIONAR</string>
+    <string name="level_note">Nota: El Sistema ajustará tu nivel después de la prueba inicial</string>
+
+    <!-- Initial Test Screen -->
+    <string name="initial_test_title">PRUEBA INICIAL</string>
+    <string name="initial_test_subtitle">Evaluación del Sistema</string>
+    <string name="test_instructions">El Sistema evaluará tu rendimiento en tiempo real. Completa cada ejercicio al máximo de tu capacidad.</string>
+    <string name="test_warning">Esta prueba determinará tus estadísticas base y tu verdadero nivel.</string>
+    <string name="start_test_button">INICIAR EVALUACIÓN</string>
+    <string name="next_exercise_button">SIGUIENTE</string>
+    <string name="complete_exercise_button">COMPLETADO</string>
+    <string name="finish_test_button">FINALIZAR PRUEBA</string>
+    <string name="exercise_progress">Ejercicio</string>
+    <string name="time_remaining">Tiempo Restante</string>
+    <string name="current_exercise">Ejercicio Actual</string>
+    <string name="reps_label">Repeticiones</string>
+    <string name="rest_time">Descanso</string>
+    <string name="test_complete">¡PRUEBA COMPLETADA!</string>
+    <string name="analyzing_results">Analizando resultados...</string>
+    <string name="continue_to_app">CONTINUAR</string>
+
+    <!-- Dashboard -->
+    <string name="exp_progress">EXP PROGRESS</string>
+    <string name="player_abilities">PLAYER ABILITIES</string>
+    <string name="daily_training">[ ENTRENAMIENTO DIARIO ]</string>
+</resources>

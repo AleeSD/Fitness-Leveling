@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/dark_background">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/bottom_container"
+        android:fillViewport="true"
+        android:scrollbarThumbVertical="@color/system_blue">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <!-- Header -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="20dp"
+                android:text="TÉRMINOS Y CONDICIONES"
+                style="@style/SystemValue"
+                android:textSize="28sp"
+                android:textColor="@color/text_primary"
+                android:shadowColor="@color/system_blue"
+                android:shadowDx="0"
+                android:shadowDy="0"
+                android:shadowRadius="10" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:text="CONTRATO DEL SISTEMA"
+                style="@style/SystemValue"
+                android:textSize="16sp"
+                android:textColor="@color/system_blue" />
+
+            <View
+                android:layout_width="120dp"
+                android:layout_height="2dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/gradient_line" />
+
+            <!-- Terms Card -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                app:cardBackgroundColor="#0D00D1FF"
+                app:strokeColor="@color/system_blue"
+                app:strokeWidth="1dp"
+                app:cardCornerRadius="4dp">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="20dp">
+
+                    <!-- Decorative Corners -->
+                    <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/corner_top_left" app:tint="@color/system_blue" />
+                    <ImageView android:layout_width="12dp" android:layout_height="12dp" android:layout_alignParentEnd="true" android:rotation="90" android:src="@drawable/corner_top_left" app:tint="@color/system_blue" />
+                    <ImageView android:layout_width="12dp" android:layout_height="12dp" android:layout_alignParentBottom="true" android:rotation="270" android:src="@drawable/corner_top_left" app:tint="@color/system_blue" />
+                    <ImageView android:layout_width="12dp" android:layout_height="12dp" android:layout_alignParentEnd="true" android:layout_alignParentBottom="true" android:rotation="180" android:src="@drawable/corner_top_left" app:tint="@color/system_blue" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="1. ACEPTACIÓN DEL CONTRATO"
+                            style="@style/SystemValue"
+                            android:textSize="14sp"
+                            android:textColor="@color/system_blue"
+                            android:layout_marginBottom="8dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Al aceptar este contrato, te conviertes en un Hunter del Sistema. Esto implica el compromiso de mejorar tus capacidades físicas y mentales mediante el entrenamiento constante."
+                            android:textColor="@color/text_primary"
+                            android:textSize="13sp"
+                            android:layout_marginBottom="16dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="2. MISIONES DIARIAS"
+                            style="@style/SystemValue"
+                            android:textSize="14sp"
+                            android:textColor="@color/system_blue"
+                            android:layout_marginBottom="8dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="El Sistema asignará misiones diarias que deberás completar antes de la medianoche. El incumplimiento activará el modo Penalty Zone."
+                            android:textColor="@color/text_primary"
+                            android:textSize="13sp"
+                            android:layout_marginBottom="16dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="3. PROGRESIÓN Y ESTADÍSTICAS"
+                            style="@style/SystemValue"
+                            android:textSize="14sp"
+                            android:textColor="@color/system_blue"
+                            android:layout_marginBottom="8dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Tus estadísticas (STR, AGI, VIT, INT, SENSE) se actualizarán en tiempo real según tu desempeño. El Sistema registra cada acción y la convierte en experiencia."
+                            android:textColor="@color/text_primary"
+                            android:textSize="13sp"
+                            android:layout_marginBottom="16dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="4. PRIVACIDAD Y DATOS"
+                            style="@style/SystemValue"
+                            android:textSize="14sp"
+                            android:textColor="@color/system_blue"
+                            android:layout_marginBottom="8dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Tus datos de progreso se almacenan de forma segura en la nube. Solo tú tienes acceso a tu perfil de Hunter."
+                            android:textColor="@color/text_primary"
+                            android:textSize="13sp"
+                            android:layout_marginBottom="16dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="5. RESPONSABILIDAD"
+                            style="@style/SystemValue"
+                            android:textSize="14sp"
+                            android:textColor="@color/system_blue"
+                            android:layout_marginBottom="8dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Consulta con un profesional de la salud antes de comenzar cualquier programa de ejercicio. El Sistema no se hace responsable por lesiones derivadas del uso inadecuado."
+                            android:textColor="@color/text_primary"
+                            android:textSize="13sp" />
+
+                    </LinearLayout>
+                </RelativeLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Warning Card -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                app:cardBackgroundColor="#1AFF0000"
+                app:strokeColor="#4DFF0000"
+                app:strokeWidth="1dp"
+                app:cardCornerRadius="8dp">
+                
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="16dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+                    
+                    <ImageView
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:src="@android:drawable/ic_dialog_alert"
+                        app:tint="#FF4444" />
+                    
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:orientation="vertical">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="ADVERTENCIA"
+                            android:textColor="#FF4444"
+                            android:textStyle="bold"
+                            android:textSize="12sp"
+                            android:letterSpacing="0.05" />
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="Una vez aceptado el contrato, no podrás retroceder. El Sistema te acompañará en tu evolución como Hunter."
+                            android:textColor="@color/text_secondary"
+                            android:textSize="11sp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom Container -->
+    <LinearLayout
+        android:id="@+id/bottom_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:background="@color/dark_background"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <!-- Checkbox -->
+        <CheckBox
+            android:id="@+id/cb_accept_terms"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="He leído y acepto los términos del Sistema"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp"
+            android:buttonTint="@color/system_blue" />
+
+        <!-- Continue Button -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_continue"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="ACEPTAR CONTRATO"
+                android:backgroundTint="@color/system_blue"
+                android:textColor="@color/dark_background"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                app:cornerRadius="4dp"
+                app:icon="@android:drawable/ic_menu_send"
+                app:iconGravity="textEnd"
+                app:iconTint="@color/dark_background" />
+
+            <!-- Decorative corners -->
+            <ImageView android:layout_width="10dp" android:layout_height="10dp" android:layout_gravity="top|start" android:layout_margin="4dp" android:src="@drawable/corner_top_left" app:tint="@color/dark_background" />
+            <ImageView android:layout_width="10dp" android:layout_height="10dp" android:layout_gravity="bottom|end" android:layout_margin="4dp" android:rotation="180" android:src="@drawable/corner_top_left" app:tint="@color/dark_background" />
+        </FrameLayout>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

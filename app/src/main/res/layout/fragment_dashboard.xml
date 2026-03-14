@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/dark_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:id="@+id/tv_level_display"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="LEVEL 1"
+                style="@style/SystemValue"
+                android:textSize="40sp"
+                android:textColor="@color/system_cyan"
+                android:shadowColor="@color/system_cyan"
+                android:shadowRadius="8"
+                android:shadowDx="0"
+                android:shadowDy="0" />
+
+            <TextView
+                android:id="@+id/tv_rank_display"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="E-RANK HUNTER"
+                style="@style/SystemLabel"
+                android:textSize="14sp" />
+
+            <View
+                android:layout_width="60dp"
+                android:layout_height="2dp"
+                android:layout_marginTop="8dp"
+                android:background="@color/system_blue" />
+        </LinearLayout>
+
+        <!-- EXP Card -->
+        <com.google.android.material.card.MaterialCardView
+            style="@style/SystemCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardBackgroundColor="#0D00D1FF"
+            app:strokeColor="@color/system_blue"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="EXPERIENCE POINTS"
+                        style="@style/SystemLabel" />
+                    <TextView
+                        android:id="@+id/tv_exp_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:text="0 / 100 XP"
+                        style="@style/SystemLabel"
+                        android:textColor="@color/text_primary" />
+                </RelativeLayout>
+
+                <ProgressBar
+                    android:id="@+id/pb_experience"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="10dp"
+                    android:progressDrawable="@drawable/custom_progress_bar" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Attributes Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PLAYER ABILITIES"
+            style="@style/SystemLabel"
+            android:layout_marginBottom="8dp"
+            android:layout_marginStart="4dp" />
+
+        <!-- STR -->
+        <com.google.android.material.card.MaterialCardView
+            style="@style/SystemCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="12dp">
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="💪 STRENGTH" style="@style/SystemLabel" android:textSize="11sp"/>
+                    <TextView android:id="@+id/tv_stat_strength" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:layout_alignParentEnd="true"
+                        android:text="10" style="@style/SystemValue" android:textSize="18sp" android:textColor="#FF4444"/>
+                </RelativeLayout>
+                <ProgressBar android:id="@+id/pb_stat_strength" style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent" android:layout_height="6dp"
+                    android:layout_marginTop="6dp" android:progressDrawable="@drawable/progress_red" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- AGI -->
+        <com.google.android.material.card.MaterialCardView
+            style="@style/SystemCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="12dp">
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="⚡ AGILITY" style="@style/SystemLabel" android:textSize="11sp"/>
+                    <TextView android:id="@+id/tv_stat_agility" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:layout_alignParentEnd="true"
+                        android:text="10" style="@style/SystemValue" android:textSize="18sp" android:textColor="#00FF85"/>
+                </RelativeLayout>
+                <ProgressBar android:id="@+id/pb_stat_agility" style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent" android:layout_height="6dp"
+                    android:layout_marginTop="6dp" android:progressDrawable="@drawable/progress_green" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- VIT -->
+        <com.google.android.material.card.MaterialCardView
+            style="@style/SystemCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="12dp">
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="❤️ VITALITY" style="@style/SystemLabel" android:textSize="11sp"/>
+                    <TextView android:id="@+id/tv_stat_vitality" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:layout_alignParentEnd="true"
+                        android:text="10" style="@style/SystemValue" android:textSize="18sp" android:textColor="@color/system_blue"/>
+                </RelativeLayout>
+                <ProgressBar android:id="@+id/pb_stat_vitality" style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent" android:layout_height="6dp"
+                    android:layout_marginTop="6dp" android:progressDrawable="@drawable/custom_progress_bar" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- INT -->
+        <com.google.android.material.card.MaterialCardView
+            style="@style/SystemCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="12dp">
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="🧠 INTELLIGENCE" style="@style/SystemLabel" android:textSize="11sp"/>
+                    <TextView android:id="@+id/tv_stat_intelligence" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:layout_alignParentEnd="true"
+                        android:text="10" style="@style/SystemValue" android:textSize="18sp" android:textColor="@color/system_purple"/>
+                </RelativeLayout>
+                <ProgressBar android:id="@+id/pb_stat_intelligence" style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent" android:layout_height="6dp"
+                    android:layout_marginTop="6dp" android:progressDrawable="@drawable/progress_purple" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- SENSE -->
+        <com.google.android.material.card.MaterialCardView
+            style="@style/SystemCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="12dp">
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="👁️ SENSE" style="@style/SystemLabel" android:textSize="11sp"/>
+                    <TextView android:id="@+id/tv_stat_sense" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:layout_alignParentEnd="true"
+                        android:text="10" style="@style/SystemValue" android:textSize="18sp" android:textColor="@color/system_gold"/>
+                </RelativeLayout>
+                <ProgressBar android:id="@+id/pb_stat_sense" style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent" android:layout_height="6dp"
+                    android:layout_marginTop="6dp" android:progressDrawable="@drawable/progress_gold" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Train Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_train"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginBottom="16dp"
+            android:text="[ ENTRENAMIENTO DIARIO ]"
+            android:textColor="@color/system_cyan"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.1"
+            app:strokeWidth="1dp"
+            app:strokeColor="@color/system_blue"
+            app:backgroundTint="@color/surface_card"
+            style="@style/Widget.Material3.Button.OutlinedButton" />
+
+        <!-- System Messages -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SYSTEM MESSAGES"
+            style="@style/SystemLabel"
+            android:layout_marginBottom="8dp"
+            android:layout_marginStart="4dp" />
+
+        <LinearLayout
+            android:id="@+id/layout_system_messages"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="16dp">
+
+            <!-- Default message -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/SystemCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                app:cardBackgroundColor="#0D00D1FF"
+                app:strokeColor="@color/system_blue"
+                app:strokeWidth="1dp">
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="🔔 El Sistema te observa. Comienza tu entrenamiento."
+                        android:textColor="@color/text_primary" android:textSize="13sp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:text="AHORA" style="@style/SystemLabel" android:textSize="10sp" />
+                </RelativeLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

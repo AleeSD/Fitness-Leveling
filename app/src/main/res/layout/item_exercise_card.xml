@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    app:cardBackgroundColor="@color/surface_card"
+    app:strokeColor="@color/system_blue"
+    app:strokeWidth="1dp"
+    app:cardCornerRadius="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="14dp">
+
+        <!-- Nombre + XP -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp">
+            <TextView
+                android:id="@+id/tv_ex_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toStartOf="@+id/tv_ex_xp"
+                android:layout_alignParentStart="true"
+                android:text="Ejercicio"
+                android:textColor="@color/text_primary"
+                android:textStyle="bold"
+                android:textSize="15sp" />
+            <TextView
+                android:id="@+id/tv_ex_xp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:text="+50 XP"
+                android:textColor="@color/system_blue"
+                android:textStyle="bold"
+                android:textSize="13sp" />
+        </RelativeLayout>
+
+        <!-- Reps + Atributo -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="10dp">
+            <TextView
+                android:id="@+id/tv_ex_reps"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="3 series × 15 reps"
+                android:textColor="@color/text_secondary"
+                android:textSize="13sp" />
+            <TextView
+                android:id="@+id/tv_ex_attr"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="+2 STR"
+                android:textColor="#00FF85"
+                android:textStyle="bold"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_ex_start"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:text="INICIAR EJERCICIO"
+            android:textColor="@color/dark_background"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/system_blue"
+            app:cornerRadius="4dp" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

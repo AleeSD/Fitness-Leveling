@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/dark_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="HUNTER STATS"
+            style="@style/SystemValue"
+            android:textSize="32sp"
+            android:textColor="@color/system_blue"
+            android:shadowColor="@color/system_blue"
+            android:shadowRadius="8" android:shadowDx="0" android:shadowDy="0" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SIGUE TU EVOLUCIÓN"
+            style="@style/SystemLabel"
+            android:textSize="11sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Stats Overview Grid -->
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:layout_marginBottom="16dp">
+
+            <!-- Level -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_columnWeight="1" android:layout_margin="4dp"
+                app:cardBackgroundColor="#0D00D1FF" app:strokeColor="@color/system_blue"
+                app:strokeWidth="1dp" app:cardCornerRadius="4dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="LEVEL" style="@style/SystemLabel" android:textSize="11sp"/>
+                    <TextView android:id="@+id/tv_progress_level" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="1"
+                        style="@style/SystemValue" android:textSize="32sp" android:textColor="@color/system_cyan"/>
+                    <TextView android:id="@+id/tv_progress_rank" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="E-Rank Hunter"
+                        android:textColor="@color/text_secondary" android:textSize="11sp"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- XP -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_columnWeight="1" android:layout_margin="4dp"
+                app:cardBackgroundColor="#0DFFD700" app:strokeColor="@color/system_gold"
+                app:strokeWidth="1dp" app:cardCornerRadius="4dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="TOTAL XP" style="@style/SystemLabel" android:textSize="11sp"/>
+                    <TextView android:id="@+id/tv_progress_xp" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="0 XP"
+                        style="@style/SystemValue" android:textSize="24sp" android:textColor="@color/system_gold"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Streak -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_columnWeight="1" android:layout_margin="4dp"
+                app:cardBackgroundColor="#0D00FF85" app:strokeColor="#00FF85"
+                app:strokeWidth="1dp" app:cardCornerRadius="4dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="🔥 RACHA" style="@style/SystemLabel" android:textSize="11sp"/>
+                    <TextView android:id="@+id/tv_progress_streak" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="0 días"
+                        style="@style/SystemValue" android:textSize="24sp" android:textColor="#00FF85"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Quests -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_columnWeight="1" android:layout_margin="4dp"
+                app:cardBackgroundColor="#0D9D50BB" app:strokeColor="@color/system_purple"
+                app:strokeWidth="1dp" app:cardCornerRadius="4dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="🎯 QUESTS" style="@style/SystemLabel" android:textSize="11sp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="0" style="@style/SystemValue" android:textSize="32sp"
+                        android:textColor="@color/system_purple"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </GridLayout>
+
+        <!-- Attributes Progress -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="ATRIBUTOS DEL HUNTER" style="@style/SystemLabel"
+            android:layout_marginBottom="8dp" android:layout_marginStart="4dp"/>
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/SystemCard" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginBottom="16dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+
+                <!-- STR -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:layout_marginBottom="12dp">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="💪 STRENGTH" android:textColor="@color/text_secondary" android:textSize="12sp"/>
+                        <TextView android:id="@+id/tv_progress_str_val" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:layout_alignParentEnd="true"
+                            android:text="10" android:textColor="#FF4444" android:textStyle="bold" android:textSize="14sp"/>
+                    </RelativeLayout>
+                    <ProgressBar android:id="@+id/pb_progress_str" style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent" android:layout_height="6dp"
+                        android:progressDrawable="@drawable/progress_red"/>
+                </LinearLayout>
+
+                <!-- AGI -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:layout_marginBottom="12dp">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="⚡ AGILITY" android:textColor="@color/text_secondary" android:textSize="12sp"/>
+                        <TextView android:id="@+id/tv_progress_agi_val" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:layout_alignParentEnd="true"
+                            android:text="10" android:textColor="#00FF85" android:textStyle="bold" android:textSize="14sp"/>
+                    </RelativeLayout>
+                    <ProgressBar android:id="@+id/pb_progress_agi" style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent" android:layout_height="6dp"
+                        android:progressDrawable="@drawable/progress_green"/>
+                </LinearLayout>
+
+                <!-- VIT -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:layout_marginBottom="12dp">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="❤️ VITALITY" android:textColor="@color/text_secondary" android:textSize="12sp"/>
+                        <TextView android:id="@+id/tv_progress_vit_val" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:layout_alignParentEnd="true"
+                            android:text="10" android:textColor="@color/system_blue" android:textStyle="bold" android:textSize="14sp"/>
+                    </RelativeLayout>
+                    <ProgressBar android:id="@+id/pb_progress_vit" style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent" android:layout_height="6dp"
+                        android:progressDrawable="@drawable/custom_progress_bar"/>
+                </LinearLayout>
+
+                <!-- INT -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:layout_marginBottom="12dp">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="🧠 INTELLIGENCE" android:textColor="@color/text_secondary" android:textSize="12sp"/>
+                        <TextView android:id="@+id/tv_progress_int_val" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:layout_alignParentEnd="true"
+                            android:text="10" android:textColor="@color/system_purple" android:textStyle="bold" android:textSize="14sp"/>
+                    </RelativeLayout>
+                    <ProgressBar android:id="@+id/pb_progress_int" style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent" android:layout_height="6dp"
+                        android:progressDrawable="@drawable/progress_purple"/>
+                </LinearLayout>
+
+                <!-- SENSE -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="👁️ SENSE" android:textColor="@color/text_secondary" android:textSize="12sp"/>
+                        <TextView android:id="@+id/tv_progress_sen_val" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:layout_alignParentEnd="true"
+                            android:text="10" android:textColor="@color/system_gold" android:textStyle="bold" android:textSize="14sp"/>
+                    </RelativeLayout>
+                    <ProgressBar android:id="@+id/pb_progress_sen" style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent" android:layout_height="6dp"
+                        android:progressDrawable="@drawable/progress_gold"/>
+                </LinearLayout>
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Achievements -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="🏆 LOGROS DESBLOQUEADOS" style="@style/SystemLabel"
+            android:layout_marginBottom="8dp" android:layout_marginStart="4dp"/>
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/SystemCard" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginBottom="16dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:layout_marginBottom="12dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="🎯" android:textSize="28sp" android:layout_marginEnd="12dp"/>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="First Blood" android:textColor="@color/text_primary"
+                            android:textStyle="bold" android:textSize="14sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Completaste tu primer quest" android:textColor="@color/text_secondary"
+                            android:textSize="12sp"/>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="🔥" android:textSize="28sp" android:layout_marginEnd="12dp"/>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Fire Streak" android:textColor="@color/text_primary"
+                            android:textStyle="bold" android:textSize="14sp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Racha de 7 días consecutivos" android:textColor="@color/text_secondary"
+                            android:textSize="12sp"/>
+                    </LinearLayout>
+                </LinearLayout>
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

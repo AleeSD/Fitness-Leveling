@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/dark_background">
+
+    <!-- Glow Effect Background -->
+    <View
+        android:id="@+id/view_rank_glow"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:background="@android:color/transparent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:alpha="0.3" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="32dp">
+
+        <!-- System Message -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="[ SISTEMA DE EVALUACIÓN ]"
+            style="@style/SystemLabel"
+            android:textSize="12sp"
+            android:textColor="@color/system_blue"
+            android:layout_marginBottom="32dp" />
+
+        <!-- Rank Letter (Large) -->
+        <TextView
+            android:id="@+id/tv_rank_letter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="E"
+            style="@style/SystemValue"
+            android:textSize="120sp"
+            android:textColor="@color/system_blue"
+            android:shadowColor="@color/system_blue"
+            android:shadowDx="0"
+            android:shadowDy="0"
+            android:shadowRadius="30"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Rank Title -->
+        <TextView
+            android:id="@+id/tv_rank_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="HUNTER NOVATO"
+            style="@style/SystemValue"
+            android:textSize="24sp"
+            android:textColor="@color/text_primary"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Rank Description Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            app:cardBackgroundColor="#0D00D1FF"
+            app:strokeColor="@color/system_blue"
+            app:strokeWidth="1dp"
+            app:cardCornerRadius="4dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="20dp">
+
+                <!-- Decorative Corners -->
+                <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/corner_top_left" app:tint="@color/system_blue" />
+                <ImageView android:layout_width="12dp" android:layout_height="12dp" android:layout_alignParentEnd="true" android:rotation="90" android:src="@drawable/corner_top_left" app:tint="@color/system_blue" />
+                <ImageView android:layout_width="12dp" android:layout_height="12dp" android:layout_alignParentBottom="true" android:rotation="270" android:src="@drawable/corner_top_left" app:tint="@color/system_blue" />
+                <ImageView android:layout_width="12dp" android:layout_height="12dp" android:layout_alignParentEnd="true" android:layout_alignParentBottom="true" android:rotation="180" android:src="@drawable/corner_top_left" app:tint="@color/system_blue" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tv_rank_description"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Has dado el primer paso en tu viaje..."
+                        android:textColor="@color/text_primary"
+                        android:textSize="14sp"
+                        android:lineSpacingExtra="4dp"
+                        android:layout_marginBottom="16dp" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="@color/system_blue"
+                        android:alpha="0.3"
+                        android:layout_marginBottom="12dp" />
+
+                    <TextView
+                        android:id="@+id/tv_completion_time_result"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Tiempo de completación: 00:00"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="12sp"
+                        style="@style/SystemLabel" />
+
+                </LinearLayout>
+            </RelativeLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Continue Button -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_continue_to_dashboard"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="ENTRAR AL DASHBOARD"
+                android:backgroundTint="@color/system_blue"
+                android:textColor="@color/dark_background"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                app:cornerRadius="4dp"
+                app:icon="@android:drawable/ic_menu_send"
+                app:iconGravity="textEnd"
+                app:iconTint="@color/dark_background" />
+
+            <ImageView android:layout_width="10dp" android:layout_height="10dp" android:layout_gravity="top|start" android:layout_margin="4dp" android:src="@drawable/corner_top_left" app:tint="@color/dark_background" />
+            <ImageView android:layout_width="10dp" android:layout_height="10dp" android:layout_gravity="bottom|end" android:layout_margin="4dp" android:rotation="180" android:src="@drawable/corner_top_left" app:tint="@color/dark_background" />
+        </FrameLayout>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
